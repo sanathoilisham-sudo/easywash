@@ -7,8 +7,8 @@
   <meta name="description" content="Request blanket washing, bulk laundry or dry cleaning in Imphal, or choose a monthly EasyWash laundry plan from ₹1,299.">
   <meta name="theme-color" content="#f8f4eb">
   <link rel="canonical" href="https://www.easywashs.com/">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="logo.jpg">
+  <link rel="icon" type="image/jpeg" href="images/easywash-logo.jpg">
+  <link rel="apple-touch-icon" href="images/easywash-logo.jpg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EasyWash">
   <meta property="og:title" content="EasyWash | Laundry Pickup in Imphal">
@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="home.css?v=2">
+  <link rel="stylesheet" href="home.css?v=3">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "alternateName": "EasyWash by LG Enterprises",
       "url": "https://www.easywashs.com/",
       "image": "https://www.easywashs.com/images/laundry-hero.webp",
-      "logo": "https://www.easywashs.com/logo.jpg",
+      "logo": "https://www.easywashs.com/images/easywash-logo.jpg",
       "telephone": "+916009451743",
       "areaServed": {"@type": "City", "name": "Imphal"},
       "address": {
@@ -43,13 +43,16 @@
       "openingHours": "Mo-Su 08:00-19:00"
     }
   </script>
-  <script src="home.js?v=2" defer></script>
+  <script src="home.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#top" aria-label="EasyWash home">EasyWash<span>.</span></a>
+      <a class="wordmark" href="#top" aria-label="EasyWash home">
+        <span class="brand-mark"><img src="images/easywash-logo.jpg" alt="" width="1024" height="1536"></span>
+        EasyWash
+      </a>
       <nav aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#plans">Monthly plans</a>
@@ -90,7 +93,7 @@
         </a>
         <a class="service-card" href="#serviceRequest" data-service="dryclean">
           <img src="images/dry-clean.webp" alt="" width="540" height="360" loading="lazy" decoding="async">
-          <div><h3>Dry Clean</h3><p>View item prices</p></div>
+          <div><h3>Dry Clean</h3><p>From ₹35 per item</p></div>
         </a>
         <a class="service-card" href="#plans">
           <img src="images/monthly-laundry.webp" alt="" width="540" height="360" loading="lazy" decoding="async">
@@ -143,14 +146,7 @@
               </div>
             </div>
             <div class="service-detail" data-details="dryclean" hidden>
-              <details id="dry-clean-prices" class="rate-note">
-                <summary>Dry cleaning prices for common items</summary>
-                <dl class="rates">
-                  <dt>Shirt</dt><dd>₹49</dd><dt>Trousers</dt><dd>₹59</dd><dt>Regular saree</dt><dd>₹129</dd>
-                  <dt>Regular jacket</dt><dd>₹169</dd><dt>Two-piece suit</dt><dd>₹219</dd><dt>Extra-large bedsheet</dt><dd>₹149</dd>
-                </dl>
-                <p>Ask us for a quote on other items or special care.</p>
-              </details>
+              <p class="rate-note">Dry cleaning from ₹35 per item.</p>
               <div class="field"><label for="dryclean-items">Items to dry clean</label><textarea id="dryclean-items" name="items" rows="2" maxlength="500" placeholder="For example, two jackets and a saree" required disabled></textarea></div>
             </div>
             <div class="field-row">
@@ -182,7 +178,7 @@
           <article class="plan"><h3>Pro Plus</h3><p class="amount">₹1,499 <span>/month</span></p><dl><dt>Included</dt><dd>60 kg</dd><dt>Extra weight</dt><dd>₹38/kg</dd></dl><a class="button outline" href="#subscribe" data-plan="Pro Plus">Choose Pro Plus</a></article>
           <article class="plan"><h3>Elite</h3><p class="amount">₹2,199 <span>/month</span></p><dl><dt>Included</dt><dd>75 kg</dd><dt>Extra weight</dt><dd>₹30/kg</dd></dl><a class="button outline" href="#subscribe" data-plan="Elite">Choose Elite</a></article>
         </div>
-        <div class="add-ons" id="planDetails"><strong>Subscriber add-ons</strong><span>Blanket wash ₹200/piece</span><span>Shoe cleaning ₹150/pair</span><span>Ironing ₹15/piece</span></div>
+        <div class="add-ons" id="planDetails"><strong>Subscriber add-ons</strong><span>Blanket wash ₹200/piece</span><span>Shoe cleaning ₹150/pair</span><span>Ironing from ₹15 per piece</span></div>
       </div>
     </section>
 
@@ -264,7 +260,7 @@
   </main>
   <footer id="contact">
     <div class="shell footer-inner">
-      <div id="about"><a class="wordmark" href="#top">EasyWash<span>.</span></a><p>Laundry by LG Enterprises</p></div>
+      <div id="about"><a class="footer-brand" href="#top"><img src="images/easywash-logo.jpg" alt="EasyWash. So fresh, so easy." width="1024" height="1536" loading="lazy"></a><p>Laundry by LG Enterprises</p></div>
       <address>Khongman Zone III, Lisham Leirak<br>Imphal East, Manipur 795008<br>Every day, 8 am to 7 pm</address>
       <div class="footer-links"><a href="tel:+916009451743">Call +91 60094 51743</a><a href="https://wa.me/916009451743">Message us on WhatsApp</a></div>
       <div class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
