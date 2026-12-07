@@ -2,7 +2,7 @@
 
 const api = 'https://easywash-management-production.up.railway.app/api/webhook';
 const whatsapp = 'https://wa.me/916009451743';
-const planPrices = { Classic: 999, Pro: 1299, 'Pro Plus': 1499, Elite: 2199 };
+const planPrices = { Pro: 1299, 'Pro Plus': 1499, Elite: 2199 };
 const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const pickupForm = document.querySelector('#pickup-form');
 const subscriptionForm = document.querySelector('#subscription-form');
