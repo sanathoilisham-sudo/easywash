@@ -36,8 +36,9 @@ section, footer, [id="planDetails"] { scroll-margin-top: 1.25rem; }
 
 .site-header { border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 4.25rem; }
-.wordmark { color: inherit; font: 800 1.72rem/1 var(--title-font); letter-spacing: -.07em; text-decoration: none; }
-.wordmark span { color: #417d64; }
+.wordmark { display: inline-flex; align-items: center; gap: .6rem; color: inherit; font: 800 1.72rem/1 var(--title-font); letter-spacing: -.07em; text-decoration: none; }
+.brand-mark { flex: none; display: block; width: 3.25rem; aspect-ratio: 40 / 33; overflow: hidden; border-radius: .5rem; background: #000; }
+.brand-mark img { width: 100%; transform: translateY(-9%); }
 nav { display: flex; align-items: center; gap: clamp(.8rem, 3vw, 2.5rem); }
 nav a { color: var(--ink); font-size: .95rem; font-weight: 700; text-decoration: none; }
 nav a:hover, .footer-links a:hover, .footer-legal a:hover { text-decoration: underline; }
@@ -91,9 +92,9 @@ input, select, textarea { min-height: 2.8rem; padding: .52rem .64rem; border-rad
 textarea { resize: vertical; display: block; }
 .service-detail { display: grid; gap: .85rem; }
 .rate-note { padding: .7rem .85rem; border-radius: .55rem; color: #234238; background: var(--mint); }
-.rate-note summary, summary { font-weight: 700; }
-.rates, .plan dl { display: grid; grid-template-columns: 1fr auto; gap: .3rem .55rem; margin: .7rem 0; }
-.rates dd, .plan dd { margin: 0; font-weight: 700; }
+summary { font-weight: 700; }
+.plan dl { display: grid; grid-template-columns: 1fr auto; gap: .3rem .55rem; margin: .7rem 0; }
+.plan dd { margin: 0; font-weight: 700; }
 .link-button { border: 0; background: none; padding: .45rem 0 0; color: var(--teal); text-decoration: underline; text-underline-offset: .2em; font-weight: 700; }
 .location-status { display: block; color: var(--muted); font-size: .88rem; }
 .form-status { border-radius: .5rem; background: var(--mint); padding: .75rem; }
@@ -133,7 +134,8 @@ footer a { color: inherit; }
 .footer-links, .footer-legal { display: flex; flex-wrap: wrap; gap: .38rem 1.2rem; }
 .footer-links { flex-direction: column; }
 .footer-legal { grid-column: 1 / -1; border-top: 1px solid #5b786c; padding-top: .85rem; font-size: .9rem; }
-footer .wordmark span { color: #acd9a6; }
+.footer-brand { display: block; width: 7.25rem; }
+.footer-brand img { width: 100%; border-radius: .55rem; }
 footer :focus-visible { outline-color: white; }
 
 @media (max-width: 950px) {
@@ -156,6 +158,7 @@ footer :focus-visible { outline-color: white; }
 @media (max-width: 430px) {
   .header-inner { min-height: 3.6rem; }
   .wordmark { font-size: 1.52rem; }
+  .brand-mark { width: 2.5rem; }
   nav a { font-size: .84rem; }
   .service-card div { padding: .75rem; }
   .service-card h3 { font-size: 1.02rem; }

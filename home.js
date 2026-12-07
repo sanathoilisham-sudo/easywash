@@ -248,7 +248,6 @@ document.querySelectorAll('a[data-service]').forEach(link => {
   link.addEventListener('click', () => {
     service.value = link.dataset.service;
     updateService();
-    document.querySelector('#dry-clean-prices').open = service.value === 'dryclean';
   });
 });
 document.querySelectorAll('a[data-plan]').forEach(link => {
