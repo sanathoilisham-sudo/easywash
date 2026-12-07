@@ -100,7 +100,7 @@ textarea { resize: vertical; display: block; }
 .form-status[data-state="error"] { background: #f8e7dd; color: #70301c; }
 
 .plan-section { background: #edf0e6; }
-.plan-grid { margin-top: 1.65rem; }
+.plan-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 1.65rem; }
 .plan { display: flex; flex-direction: column; gap: .5rem; }
 .plan .amount { font-family: var(--title-font); font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: -.06em; line-height: 1.25; }
 .amount span { font: 500 .9rem var(--body-font); color: var(--muted); letter-spacing: 0; }
