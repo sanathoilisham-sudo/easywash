@@ -34,11 +34,16 @@ section, footer, [id="planDetails"] { scroll-margin-top: 1.25rem; }
 .skip-link { position: absolute; top: .65rem; left: 1rem; z-index: 5; padding: .6rem 1rem; background: var(--white); transform: translateY(-150%); }
 .skip-link:focus { transform: translateY(0); }
 
-.site-header { border-bottom: 1px solid var(--line); }
-.header-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 4.25rem; }
-.wordmark { display: inline-flex; align-items: center; gap: .6rem; color: inherit; font: 800 1.72rem/1 var(--title-font); letter-spacing: -.07em; text-decoration: none; }
-.brand-mark { flex: none; display: block; width: 3.25rem; aspect-ratio: 40 / 33; overflow: hidden; border-radius: .5rem; background: #000; }
-.brand-mark img { width: 100%; transform: translateY(-9%); }
+.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; justify-content: space-between; align-items: center; gap: .85rem; min-height: 5.6rem; }
+.wordmark { display: inline-flex; flex: none; align-items: center; gap: .7rem; }
+/* The supplied artwork has the splash and lettering stacked. Show them side by side in the header. */
+.brand-mark, .brand-name { display: block; overflow: hidden; }
+.brand-mark { width: 5.6rem; aspect-ratio: 1194 / 990; }
+.brand-name { width: 10.5rem; aspect-ratio: 1194 / 335; }
+.brand-mark img, .brand-name img { width: 100%; }
+.brand-mark img { transform: translateY(-8.125%); }
+.brand-name img { transform: translateY(-70.4%); }
 nav { display: flex; align-items: center; gap: clamp(.8rem, 3vw, 2.5rem); }
 nav a { color: var(--ink); font-size: .95rem; font-weight: 700; text-decoration: none; }
 nav a:hover, .footer-links a:hover, .footer-legal a:hover { text-decoration: underline; }
@@ -134,8 +139,8 @@ footer a { color: inherit; }
 .footer-links, .footer-legal { display: flex; flex-wrap: wrap; gap: .38rem 1.2rem; }
 .footer-links { flex-direction: column; }
 .footer-legal { grid-column: 1 / -1; border-top: 1px solid #5b786c; padding-top: .85rem; font-size: .9rem; }
-.footer-brand { display: block; width: 7.25rem; }
-.footer-brand img { width: 100%; border-radius: .55rem; }
+.footer-brand { display: block; width: 8.5rem; aspect-ratio: 1194 / 1470; overflow: hidden; border-radius: .55rem; background: #fff; }
+.footer-brand img { width: 100%; transform: translateY(-8.125%); }
 footer :focus-visible { outline-color: white; }
 
 @media (max-width: 950px) {
@@ -144,6 +149,10 @@ footer :focus-visible { outline-color: white; }
 }
 @media (max-width: 760px) {
   .shell { width: min(100% - 2rem, 34rem); }
+  .header-inner { min-height: 4.5rem; }
+  .wordmark { gap: .4rem; }
+  .brand-mark { width: 3.8rem; }
+  .brand-name { width: 7.5rem; }
   .hero-inner, .split { grid-template-columns: 1fr; }
   .hero-copy { padding: 1.85rem 0 1.55rem; gap: .95rem; }
   .hero-art { min-height: 0; aspect-ratio: 1.65; border-radius: .85rem .85rem 0 0; }
@@ -156,10 +165,8 @@ footer :focus-visible { outline-color: white; }
   .nav-contact { display: none; }
 }
 @media (max-width: 430px) {
-  .header-inner { min-height: 3.6rem; }
-  .wordmark { font-size: 1.52rem; }
-  .brand-mark { width: 2.5rem; }
-  nav a { font-size: .84rem; }
+  .header-inner nav { flex-direction: column; align-items: flex-end; gap: .1rem; }
+  nav a { font-size: .84rem; white-space: nowrap; }
   .service-card div { padding: .75rem; }
   .service-card h3 { font-size: 1.02rem; }
   .service-card p { font-size: .86rem; }
